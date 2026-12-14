@@ -5,6 +5,14 @@ Todas as alterações notáveis deste projeto serão documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/)
 e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.2.1] - 2026-12-14
+
+### 🐛 Correções de Bugs
+- **Verificação de yt-dlp e FFmpeg no Windows (`fix(settings)`)**:
+  - A sonda de versão lia a saída só depois do processo terminar e desistia em 5 segundos.
+  - No Windows o pipe enche, o FFmpeg pode responder no stderr e o `yt-dlp.exe` demora a se extrair, então a configuração recusava binários que já estavam instalados.
+  - A leitura agora acompanha stdout e stderr, tolera bytes fora de UTF-8 e espera até 30 segundos.
+
 ## [1.2.0] - 2026-11-09
 
 ### 🚀 Novas Funcionalidades

@@ -4,6 +4,16 @@ Acompanhe as atualizações e melhorias lançadas para tornar sua experiência c
 
 ---
 
+## 🌟 Versão 1.2.1 — Configuração no Windows
+
+*Data de lançamento: 14 de dezembro de 2026*
+
+### ⚙️ yt-dlp e FFmpeg reconhecidos no Windows
+- **O que mudou**: Na tela de configuração, o app encontrava o yt-dlp e o FFmpeg, mas dizia que a versão não era aceita e impedia o uso.
+- **Como fica**: A verificação espera o programa responder e lê a versão mesmo quando ela sai no outro canal. A primeira abertura do yt-dlp no Windows pode levar alguns segundos.
+
+---
+
 ## 🌟 Versão 1.2.0 — Downloads Mais Confiáveis e Pacotes Oficiais
 
 *Data de lançamento: 09 de novembro de 2026*
