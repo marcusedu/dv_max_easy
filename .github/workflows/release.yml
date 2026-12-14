@@ -37,7 +37,9 @@ jobs:
       matrix:
         platform:
           - name: macos
-            runner: macos-latest
+            # macos-latest é o pool arm64 do macOS 26. Em pico de fila o
+            # job fica 15 min sem runner e o GitHub cancela a publicação.
+            runner: macos-15
           # windows-2022 traz o Visual Studio 2022 com o workload de C++ que o Flutter procura.
           # ubuntu-24.04 fica fixo: ubuntu-latest está migrando para 26.04 e o .deb depende do libmpv2 dessa imagem.
           - name: windows
